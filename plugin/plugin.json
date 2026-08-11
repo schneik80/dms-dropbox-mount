@@ -1,0 +1,21 @@
+{
+    "id": "rcloneDropbox",
+    "name": "Dropbox Mount",
+    "description": "Mount and unmount the Dropbox rclone remote, with automount on startup",
+    "version": "1.0.0",
+    "author": "schneik",
+    "type": "widget",
+    "capabilities": ["dankbar-widget", "storage"],
+    "component": "./DropboxWidget.qml",
+    "settings": "./DropboxSettings.qml",
+    "startupCheck": "./StartupCheck.qml",
+    "icon": "cloud",
+    "requires_dms": ">=1.5.0",
+    "dependencies": ["rclone", "fuse3"],
+    "permissions": [
+        "settings_read",
+        "settings_write",
+        "process",
+        "network"
+    ]
+}
