@@ -46,6 +46,8 @@ opening a terminal.
 
 ## Why
 
+Initial need was a solution for Dropbox on [Asahi Linux](https://asahilinux.org/), an aarch64 Linux for Apple Silicon Macs. Dropbox does not offer aarch64 binaries but rclone does. Rclone was a reliable alternative but I wanted a more first class experience Asahi + Niri + DMS.
+
 `rclone mount` works fine from a shell script, but a bare script gives you no indication of whether
 the mount is up, no way to recover it without a terminal, and no sane story for login — mounting
 before the network is ready just fails silently.
